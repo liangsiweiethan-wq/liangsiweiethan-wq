@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">页边手记 · Ethan</title>
+  <desc id="desc">一本摊开的书，左页标出引文，右页写着代码。一支钢笔搁在旁边。</desc>
+  <style>
+    svg {
+      --paper: #f8f4e9; --page: #fffdf6; --ink: #213e50; --line: #96acb3;
+      --tab: #cb5137; --marker: #f7d783; --shade: #dcd9c9; --gold: #b9823c;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --paper: #18232e; --page: #223442; --ink: #e4e7db; --line: #7794ab;
+        --tab: #ff9171; --marker: #76602c; --shade: #101c26; --gold: #edbc71;
+      }
+    }
+    .ink { fill: var(--ink) }
+    .tab { fill: var(--tab) }
+    .blue { fill: none; stroke: var(--ink); stroke-width: 2.8 }
+    .red { fill: none; stroke: var(--tab); stroke-width: 3.5 }
+    .fine { stroke-width: 1.7 }
+    .sheet { fill: var(--page) }
+  </style>
+  <defs>
+    <pattern id="rule" width="1200" height="36" patternUnits="userSpaceOnUse">
+      <path d="M0 35.5H1200" stroke="var(--line)" opacity=".28"/>
+    </pattern>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M-2 7L7-2M5 9L9 5" stroke="var(--ink)" stroke-width="1.3"/>
+    </pattern>
+    <path id="star" d="M-2-20L2-22 2-6 14-17 18-13 6-2 23-3 22 2 6 2 17 14 13 17 2 6 3 22-2 21-2 6-15 18-18 14-6 2-22 3-21-2-6-2-18-13-15-17-2-6Z"/>
+  </defs>
+  <rect width="1200" height="300" rx="12" fill="var(--paper)"/>
+  <rect width="1200" height="300" rx="12" fill="url(#rule)"/>
+  <path d="M54 0V300M61 0V300" stroke="var(--tab)" opacity=".45" stroke-width="1.5"/>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <text x="112" y="65" class="ink" font-family="Menlo,Consolas,monospace" font-size="19" letter-spacing="3.6">LAW / PHILOSOPHY / CODE</text>
+    <text x="101" y="177" class="ink" font-family="Songti SC,STSong,Noto Serif CJK SC,SimSun,serif" font-weight="bold" font-size="94" letter-spacing="7">页边手记</text>
+    <use href="#star" class="tab" transform="translate(525 106) rotate(15) scale(.84)"/>
+    <path class="red" d="M110 201Q195 187 327 195M122 207Q167 198 238 199"/>
+    <!-- Handwritten signature -->
+    <g class="blue" transform="translate(334 236) rotate(-7)" style="stroke-width:3.3">
+      <path d="M37-13C66-37 16-24 10-7 5 6 29 0 34-4 22-2-12 12-6 25 1 40 44 22 62 6"/>
+      <path d="M80-22C60 3 43 47 80 10M46-1Q70-7 99-5"/>
+      <path d="M75 25C87-3 116-39 107-19 103-10 88 5 83 14 106-5 102 7 96 17 91 27 106 20 114 12"/>
+      <path d="M133 8C130-4 106 14 113 22 117 27 131 11 135 5 124 27 134 27 149 10L144 23C168-6 167 6 163 14 154 29 185 16 197 10"/>
+      <path class="fine" d="M37 41Q106 26 213 31"/>
+    </g>
+
+    <!-- Cloth cover, page edges and ribbon -->
+    <g transform="translate(829 145) rotate(-6)">
+      <path fill="url(#hatch)" opacity=".32" d="M-193 19L-224 104Q-148 135-14 126Q100 104 224 116L210 72Z"/>
+      <path class="ink" d="M-188-85Q-63-102 0-71Q80-102 191-85L217 100Q105 92 21 118Q0 132-23 117Q-99 98-219 102Z"/>
+      <path fill="var(--shade)" d="M-186-90Q-85-108 0-70Q84-113 186-90L208 92Q107 81 16 110L-13 110Q-100 82-210 94Z"/>
+      <path class="blue fine" d="M-207 88Q-95 78-14 105M12 104Q91 77 205 87M-202 82Q-93 72-15 100M10 100Q95 71 203 81"/>
+      <path class="tab" d="M-87 52L-91 127-73 113-60 132-56 55Z"/>
+      <path class="blue sheet" d="M0-78Q-64-121-179-102L-202 75Q-87 58 0 101Q71 62 201 75L181-101Q74-120 0-78Z"/>
+      <path class="blue" d="M0-78Q4-8 0 101"/>
+      <path class="blue fine" opacity=".45" d="M-4-72L-8 91M5-72Q12-13 6 84M-175-92L-193 66M175-90L192 68"/>
+      <path fill="url(#hatch)" opacity=".28" d="M-22-86Q-7-12-23 90L0 101V-78ZM2-78L20-86Q7 5 18 92L1 100Z"/>
+
+      <!-- An annotated passage -->
+      <path fill="var(--marker)" d="M-153-17Q-108-23-45-6L-48 10Q-92-4-155-1Z"/>
+      <text x="-157" y="-45" class="ink" font-size="43" font-family="Georgia,serif" font-style="italic">§</text>
+      <path class="blue" d="M-119-60Q-88-63-49-52M-154-33Q-103-39-43-22M-152-9Q-129-12-109-9M-101-9Q-76-7-50 1M-156 11Q-94 7-44 24M-158 31Q-118 29-86 36"/>
+      <path class="red" d="M-151 3Q-102-1-52 12M-166-21L-174-22-178 16-169 17"/>
+      <path class="red fine" d="M-93 39C-105 81-48 38-36 59M-42 49L-35 60-48 58"/>
+      <text x="-163" y="57" class="ink" font-size="17" font-family="Georgia,serif" font-style="italic">27</text>
+      <path class="red fine" d="M-168 43C-189 68-137 71-132 54-129 41-154 34-170 49"/>
+
+      <!-- Code in the opposite margin -->
+      <path class="blue" d="M40-41L54-35 41-25M64-27L83-31M42-5L51-7M61-9Q86-15 119-14M128-14L151-14M64 10L76 7M87 5L121 3M64 28L98 22M112 21L145 19M42 53L57 49M67 46L95 41"/>
+      <path class="red" d="M122-76C110-76 128-58 112-57 127-58 111-39 125-41M139-76C153-78 136-59 152-60 136-59 154-42 141-42"/>
+      <path class="red fine" d="M156 36Q129 33 118 46M121 35L116 48 129 46"/>
+      <path fill="var(--tab)" d="M44-93L45-50 57-62 70-55 68-100Z"/>
+      <path class="blue fine" d="M-191-106Q-122-121-65-110M102-113Q141-117 178-109"/>
+    </g>
+    <!-- Fountain pen -->
+    <g transform="translate(1111 148) rotate(22)">
+      <path fill="url(#hatch)" opacity=".26" d="M6-111Q23-121 26-101L24 74 9 114Z"/>
+      <path class="ink" d="M-14-105Q-10-118 10-111Q15-108 15-100L13 36 9 76H-9L-13 36Z"/>
+      <path class="blue sheet" d="M-9 76L-12 86 0 117 12 86 9 76Z"/>
+      <path class="blue fine" d="M0 90V116"/>
+      <circle cy="88" r="2.8" class="ink"/>
+      <path stroke="var(--gold)" stroke-width="5" d="M-13-36H14M-10 72H10M-12 37H12"/>
+      <path stroke="var(--page)" stroke-width="2" d="M-8-98V-46M-7-27L-6 29M-5 45L-4 64"/>
+      <path d="M8-98Q17-99 18-91V-55" fill="none" stroke="var(--gold)" stroke-width="3.5"/>
+      <circle cx="18" cy="-55" r="3.5" fill="var(--gold)"/>
+    </g>
+    <path class="red" d="M575 58L599 71M600 35L610 57M623 37L620 53"/>
+    <path class="blue fine" d="M1064 266q-31 14-22 2t-17 2"/>
+  </g>
+</svg>

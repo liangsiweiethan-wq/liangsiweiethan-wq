@@ -1,39 +1,34 @@
-### 你好，我是 Ethan 👋
+![Ethan 的页边手记，摊开的书上有引文批注和几行代码](./assets/marginalia.svg)
 
-**专注打造「本地优先 · 零冗余依赖 · 边界可控」的 AI Agent 基础设施与效率工具。**  
-*Building local-first, zero-bloat AI agent infrastructure & verifiable developer tools.*
+你好，我是 **Ethan**。我研究法学理论，主要关注**英美分析法哲学与道德哲学**。<br>
+*I study legal and moral philosophy and build tools for reading and coding.*
 
-拒绝臃肿黑盒与破坏性魔改，习惯用平台原生能力（`Node 24+ / SQLite / SwiftUI`）打磨轻量、可控、开箱即跑的工程工具。
+有时候，我连一句话在书页上的位置都记得，偏偏想不起页码。等到写脚注，又得翻回原书去找。我给自己写的工具，很多都始于这样的小麻烦。
 
----
+<!-- activity:start -->
 
-### 🔥 开源代表项目 / Featured Projects
+> **最近更新**　[全部仓库 ↗](https://github.com/liangsiweiethan-wq?tab=repositories)<br>
+> `2026.12.16`　[MailMaster MCP](https://github.com/liangsiweiethan-wq/mailmaster-mcp/activity)<br>
+> `2026.12.08`　[AGY Worker MCP](https://github.com/liangsiweiethan-wq/agy-worker-mcp/activity)<br>
+> `2026.12.08`　[AGY Context](https://github.com/liangsiweiethan-wq/agy-context/activity)
 
-| 项目 | 定位 | 解决什么真实痛点 | 核心技术 |
-| :--- | :--- | :--- | :--- |
-| **[🏰 BastionCC（棱堡）](https://github.com/liangsiweiethan-wq/bastion-cc)** | AI Agent 远程工作台 · `v0.1.0` | 用反代 API 接第三方客户端容易打穿 Prompt Cache、几轮烧完 Claude Pro 额度；纯 SSH 又缺现代 UI。BastionCC 让服务端原生直呼 `claude --resume` 稳保高缓存命中率，外层配齐 Electron 桌面端、零依赖 Web 控制台（自动 SSE 实时流）、6 位配对码与多账号隔离仓。 | `TypeScript` · `Node 24` · `SQLite` · `Electron` |
-| **[⚓ PromptKeel（龙骨）](https://github.com/liangsiweiethan-wq/promptkeel)** | 跨宿主 Prompt 编译器与自适应会话 · `v0.2.0` | 多套 AI 编程宿主（`DSH` / `Claude Code` / `Codex CLI` / `OpenCode`）规则碎片化、手改无回滚、多轮网关易被拒答与代理横幅污染。PromptKeel 以 `<480` token 硬上限确定性编译、保留 `SHA-256` 原始字节事务回滚，并内置 `promptkeel session` 两轴降级与 `127.0.0.1:7788` 本地工作台（零依赖、225 项测试全绿）。 | `JavaScript` · `Node 20+` · `Zero-Deps` · `SHA-256` |
-| **[📌 PinCite（页锚）](https://github.com/liangsiweiethan-wq/pincite)** | 本地优先 PDF 引文精查工具 · `v0.3.0` | 面对上千份中英 PDF 核对逐字引文与准确页码时，预览容易丢选区、AI 易编造页码。PinCite 全程只读原 PDF，以 `index.db` + `fulltext.db` 双库检索并按 SHA-256 指纹验真回跳 UTF-16 精确高亮区间，严格分离物理页 / `/PageLabels` / 印刷页，内置 21 种引注体例与 stdio MCP 接口（零第三方依赖、1,130 项测试全绿）。 | `Swift 6` · `SwiftUI` · `PDFKit` · `SQLite FTS5` · `MCP` |
-| **[🧠 AGY Context](https://github.com/liangsiweiethan-wq/agy-context)** | Antigravity 统一上下文记忆与守护 · `v2.0.1` | 跨长会话与压缩边界容易丢失早期指令和文件路径，全量读取原始日志又会打爆上下文窗口。AGY Context 将会话检索与压缩回水合二为一，基于原生 `node:sqlite` FTS5、ReDoS 安全正则与可选本地语义混合检索（`<= 4096B` 载荷预算），并经 `PreInvocation` Hook 自动回水关键状态（零外部依赖、101 项测试全绿）。 | `Node.js 22+` · `SQLite FTS5` · `MCP` · `Zero-Deps` |
-| **[🗜️ AGY Auto Compact](https://github.com/liangsiweiethan-wq/agy-auto-compact)** | Antigravity 自动压缩与草稿防丢伴生插件 · `v2.0.0` | 手动 `/compact` 节奏难把控，且切页签或超限拦截时输入框草稿容易丢失。AGY Auto Compact 通过 Language Server RPC 与只读 SQLite 实时读取真实 Token 水位，支持空闲安全点自动压缩、事务级 WAL 草稿续发、Aux Pane 监控仪表盘与压缩后回水（零外部依赖、79 项测试全绿）。 | `Node.js 22+` · `Connect-RPC` · `CDP` · `Zero-Deps` |
+<!-- activity:end -->
 
----
+### 翻书，查资料
 
-### ⚙️ 工程原则 / Engineering Principles
+**[PinCite](https://github.com/liangsiweiethan-wq/pincite) · 页锚**<br>
+在 Mac 上用半句引文搜一整批 PDF。点开结果，原文就高亮在书页上，方便核对页码和上下文。
 
-- **原生优先，拒绝脆性魔改** — 直接基于官方 CLI `--resume`、系统原生 SDK 与浏览器标准构建，不靠拆包或重拼报文破坏上游兼容性。
-- **控制 / 正文 / 执行 三面隔离** — 状态事件日志与加密正文（`AES-256-GCM`）物理分离，远端执行器采用反向轮询、不暴露入站端口。
-- **发布即门禁** — 公开仓库标配自动化单元测试 / Socket E2E、CI 类型检查以及防隐私与密钥误提交的静态/Git 历史扫描门禁。
+**[MailMaster MCP](https://github.com/liangsiweiethan-wq/mailmaster-mcp)**<br>
+有些资料藏在旧邮件里。我用它按发件人、日期和正文搜索网易邮箱大师的本地邮件和 EML 文件。
 
----
+### 和 AI 一起写代码
 
-### 🧰 核心技术栈 / Core Stack
+**[PromptKeel](https://github.com/liangsiweiethan-wq/promptkeel) · 龙骨**<br>
+我在 Claude Code 和 Codex 之间来回切换。协作规则只写一份，分别生成各自的配置，改错了还能回退。
 
-`TypeScript` · `Node.js 22+ / 24+` · `Python` · `Swift / SwiftUI` · `SQLite (FTS5 / WAL)` · `MCP` · `Antigravity Plugins` · `Electron` · `Docker` · `Linux / nftables`
+**[BastionCC](https://github.com/liangsiweiethan-wq/bastion-cc) · 棱堡**<br>
+Claude Code 跑在自己的服务器上。换台电脑，打开浏览器，就能接着上次的进度往下写。
 
----
-
-### 📣 欢迎体验与交流 / Connect
-
-- 欢迎到各仓库试跑本地体验模式（自带 `Mock` 适配器，无需账号 60 秒可跑通），觉得思路有启发欢迎点个 **Star ⭐** 或在 **Issues** 交流自建经验与改进建议！
-- *Star if these tools help your workflow — feedback, bug reports, and PRs are always welcome in Issues.*
+**Antigravity 插件**<br>
+[AGY Context](https://github.com/liangsiweiethan-wq/agy-context) 帮我找回旧对话里的线索，[AGY Auto Compact](https://github.com/liangsiweiethan-wq/agy-auto-compact) 在空闲时压缩长对话。用 [AGY Worker MCP](https://github.com/liangsiweiethan-wq/agy-worker-mcp) 还可以从 Claude 终端把任务交给 Antigravity。
