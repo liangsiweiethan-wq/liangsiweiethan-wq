@@ -8,9 +8,9 @@
 <!-- activity:start -->
 
 > **最近更新**　[全部仓库 ↗](https://github.com/liangsiweiethan-wq?tab=repositories)<br>
-> `2026.12.16`　[MailMaster MCP](https://github.com/liangsiweiethan-wq/mailmaster-mcp/activity)<br>
-> `2026.12.08`　[AGY Worker MCP](https://github.com/liangsiweiethan-wq/agy-worker-mcp/activity)<br>
-> `2026.12.08`　[AGY Context](https://github.com/liangsiweiethan-wq/agy-context/activity)
+> `2026.12.16`　[PromptKeel](https://github.com/liangsiweiethan-wq/promptkeel/activity)<br>
+> `2026.12.16`　[PinCite](https://github.com/liangsiweiethan-wq/pincite/activity)<br>
+> `2026.12.16`　[MailMaster MCP](https://github.com/liangsiweiethan-wq/mailmaster-mcp/activity)
 
 <!-- activity:end -->
 
