@@ -30,5 +30,13 @@
 **[BastionCC](https://github.com/liangsiweiethan-wq/bastion-cc) · 棱堡**<br>
 Claude Code 跑在自己的服务器上。换台电脑，打开浏览器，就能接着上次的进度往下写。
 
+**[Agent Mesh MCP](https://github.com/liangsiweiethan-wq/agent-mesh-mcp)**（`v0.4.0`）<br>
+同时开着好几个 AI 终端时，不用来回复制粘贴。这个零依赖的本地 MCP 让 Claude Code、Codex Desktop、Antigravity、DSH、Pi、ZCode 和 Kimi Code 可以直接互相派活、看进度、盘中插话。
+
 **Antigravity 插件**<br>
 [AGY Context](https://github.com/liangsiweiethan-wq/agy-context) 帮我找回旧对话里的线索，[AGY Auto Compact](https://github.com/liangsiweiethan-wq/agy-auto-compact) 在空闲时压缩长对话。用 [AGY Worker MCP](https://github.com/liangsiweiethan-wq/agy-worker-mcp) 还可以从 Claude 终端把任务交给 Antigravity。
+
+### 浏览网页的小工具
+
+**[linuxdo-cf-auto-challenge](https://github.com/liangsiweiethan-wq/linuxdo-cf-auto-challenge)**（`v1.4.2`）<br>
+在 linux.do 遇到 Cloudflare 验证时，Tampermonkey 脚本会监听 `cf-mitigated` 响应，弹出同源 `/challenge` 小窗协助过盾，放行后自动刷新；正在写帖子时会保留草稿，多标签页也能同步收起。
