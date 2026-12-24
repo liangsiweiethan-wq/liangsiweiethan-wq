@@ -8,9 +8,9 @@
 <!-- activity:start -->
 
 > **最近更新**　[全部仓库 ↗](https://github.com/liangsiweiethan-wq?tab=repositories)<br>
-> `2026.12.21`　[agent-mesh-mcp](https://github.com/liangsiweiethan-wq/agent-mesh-mcp/activity)<br>
-> `2026.12.17`　[linuxdo-cf-auto-challenge](https://github.com/liangsiweiethan-wq/linuxdo-cf-auto-challenge/activity)<br>
-> `2026.12.16`　[PromptKeel](https://github.com/liangsiweiethan-wq/promptkeel/activity)
+> `2026.12.23`　[Agent Mesh MCP](https://github.com/liangsiweiethan-wq/agent-mesh-mcp/activity)<br>
+> `2026.12.23`　[MailMaster MCP](https://github.com/liangsiweiethan-wq/mailmaster-mcp/activity)<br>
+> `2026.12.23`　[AGY Auto Compact](https://github.com/liangsiweiethan-wq/agy-auto-compact/activity)
 
 <!-- activity:end -->
 
